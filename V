@@ -1,0 +1,22 @@
+@echo off
+powershell -WindowStyle Hidden -Command "$p=$env:TEMP+'\bluelock.png'; Invoke-WebRequest -Uri 'https://imgs.search.brave.com/jqGD_DojsTwJvYHb8r6HPTXt9A3lRAZQEp61iUEn-CQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kYXRh/MS5jdXBzZWxsLnBs/L3VwbG9hZC9nZW5l/cmF0b3IvMjIzMDcv/NjQweDQyMC80NDIz/MF9wcmludC10cmlt/bWVkLTEucG5nP3Jl/c2l6ZT1tYXhfc2l6/ZXMma2V5PTU1Zjlh/MjI3NjhlZWQwODUw/MDY1OTJjMTE3NGMw/MjM1' -OutFile $p; Add-Type 'using System;using System.Runtime.InteropServices;public class W{[DllImport(\"user32.dll\")]public static extern int SystemParametersInfo(int a,int b,string c,int d);}'; [W]::SystemParametersInfo(20,0,$p,3)"
+
+:: Carteles
+for /l %%i in (1,1,40) do (
+    start msg * WHO THE FUCK IS GIGA NIGGA!?
+)
+
+:: Sonido más agresivo (se reproduce 6 veces)
+powershell -WindowStyle Hidden -Command "$s=$env:TEMP+'\giganiga.mp3'; Invoke-WebRequest -Uri 'https://www.myinstants.com/media/sounds/speed-giga-niga.mp3' -OutFile $s"
+
+start "" "%TEMP%\giganiga.mp3"
+timeout /t 2 >nul
+start "" "%TEMP%\giganiga.mp3"
+timeout /t 2 >nul
+start "" "%TEMP%\giganiga.mp3"
+timeout /t 2 >nul
+start "" "%TEMP%\giganiga.mp3"
+timeout /t 2 >nul
+start "" "%TEMP%\giganiga.mp3"
+timeout /t 2 >nul
+start "" "%TEMP%\giganiga.mp3"
